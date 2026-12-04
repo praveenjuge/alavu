@@ -9,7 +9,12 @@ export default defineConfig({
     compatibilityDate: "2026-10-23",
     entrypoint,
     domains: ["alavu.praveenjuge.com"],
-    observability: { enabled: true },
+    observability: {
+      enabled: true,
+      logs: { enabled: true, invocationLogs: true },
+      traces: { enabled: true },
+      issues: { enabled: true },
+    },
     assets: {
       htmlHandling: "auto-trailing-slash",
       notFoundHandling: "404-page",
